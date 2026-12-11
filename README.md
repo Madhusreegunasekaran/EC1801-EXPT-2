@@ -121,7 +121,7 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-<img width="1550" height="797" alt="image" src="https://github.com/user-attachments/assets/c80ebef6-1991-4c02-9276-43598918de8c" />
+<img width="985" height="273" alt="WhatsApp Image 2026-12-11 at 12 08 48 PM" src="https://github.com/user-attachments/assets/c3fab719-c511-4bcb-87ba-c1c37c0c946c" />
 
 
  
